@@ -22,6 +22,10 @@ Lessons marked ✅ are written in full in this folder. The rest are outlined bel
 
 ## Module 1: Getting started
 
+### Introduction: What is programming? ✅
+Folder: [lesson-00-introduction](lesson-00-introduction/lesson.md)
+- **Goal:** a short read before the lessons: what programming is, and a first look at Java's Hello World. No code to run yet.
+
 ### Lesson 1: Setting up your computer ✅
 Folder: [lesson-01-setup](lesson-01-setup/lesson.md)
 - **Goal:** install Java 25 and a text editor, open a terminal, check `java -version`.
